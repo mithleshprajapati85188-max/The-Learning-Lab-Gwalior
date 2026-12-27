@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Coaching Portal | Free Demo & Courses</title>
+<title>Coaching Portal | Login & Sign Up</title>
 <style>
   @import url('https://googleapis.com');
   * { box-sizing: border-box; font-family: 'Poppins', sans-serif; margin: 0; padding: 0; }
@@ -16,7 +16,7 @@
   .logo-text { font-size: 20px; font-weight: 800; color: white; }
   .logo-text span { color: #facc15; }
   .nav-btns { display: flex; gap: 10px; align-items: center; }
-  .demo-btn { background: #facc15; color: #0f172a; padding: 8px 16px; border-radius: 50px; border: none; font-weight: 700; font-size: 14px; cursor: pointer; }
+  .auth-btn { background: #facc15; color: #0f172a; padding: 8px 18px; border-radius: 50px; border: none; font-weight: 700; font-size: 14px; cursor: pointer; }
   .user-pill { background: #1e293b; color: #38bdf8; padding: 6px 14px; border-radius: 50px; font-size: 13px; font-weight: 600; border: 1px solid #38bdf8; }
 
   /* Hero Banner */
@@ -26,7 +26,7 @@
   .hero h1 span { color: #facc15; }
   .hero p { font-size: 16px; color: #cbd5e1; max-width: 600px; margin: 0 auto 24px; }
   .hero-btns { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
-  .btn-gold { background: #facc15; color: #0f172a; padding: 12px 26px; border-radius: 8px; border: none; font-weight: 700; font-size: 15px; cursor: pointer; text-decoration: none; }
+  .btn-gold { background: #facc15; color: #0f172a; padding: 12px 28px; border-radius: 8px; border: none; font-weight: 700; font-size: 15px; cursor: pointer; text-decoration: none; }
   .btn-glass { background: rgba(255,255,255,0.1); color: white; border: 1px solid rgba(255,255,255,0.3); padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 15px; }
 
   /* Container & Cards */
@@ -47,11 +47,11 @@
   .btn-indigo { background: #4f46e5; color: white; }
   .btn-outline { background: #f8fafc; color: #0f172a; border: 1.5px solid #cbd5e1; }
 
-  /* Modals (Sign Up / Login & Demo Video) */
+  /* Modals */
   .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.8); z-index: 999; justify-content: center; align-items: center; padding: 15px; overflow-y: auto; }
   .modal-box { background: white; max-width: 520px; width: 100%; padding: 24px; border-radius: 16px; box-shadow: 0 20px 40px rgba(0,0,0,0.3); position: relative; }
   .tabs { display: flex; gap: 10px; margin-bottom: 18px; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; }
-  .tab-btn { flex: 1; padding: 8px; border: none; background: #f1f5f9; border-radius: 6px; font-weight: 700; cursor: pointer; }
+  .tab-btn { flex: 1; padding: 9px; border: none; background: #f1f5f9; border-radius: 6px; font-weight: 700; cursor: pointer; }
   .tab-btn.active { background: #4f46e5; color: white; }
   input, select { width: 100%; padding: 11px; margin: 6px 0 14px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 14px; }
   .video-wrap { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; margin: 12px 0; background: #000; }
@@ -72,11 +72,9 @@ const SITE_CONFIG = {
   coachingNameFirst: "The Learning",   // नाम का पहला हिस्सा
   coachingNameSecond: "Lab",           // नाम का पीला हिस्सा
   cityTagline: "GWALIOR'S SMART COACHING PORTAL",
-  // नीचे अपने लोगो की इमेज लिंक पेस्ट करें (ImgBB से बनाकर):
-  logoUrl: "https://flaticon.com",
-  // नीचे अपने YouTube डेमो वीडियो का Embed लिंक डालें (watch?v= की जगह embed/ लिखें):
-  demoVideoEmbedUrl: "https://youtube.com",
-  whatsappNumber: "919999999999"       // सिर्फ़ Batch Enroll के लिए
+  logoUrl: "https://flaticon.com", // अपना लोगो लिंक डालें
+  demoVideoEmbedUrl: "https://youtube.com",     // अपना YouTube Embed लिंक डालें
+  whatsappNumber: "919999999999"
 };
 // =====================================================================
 </script>
@@ -87,17 +85,17 @@ const SITE_CONFIG = {
     <div class="logo-text"><span id="name-1" style="color:white;"></span> <span id="name-2"></span></div>
   </div>
   <div class="nav-btns" id="nav-area">
-    <button class="demo-btn" onclick="openAuthModal()">🎓 Join Free Demo</button>
+    <button class="auth-btn" onclick="openAuthModal()">Sign Up / Login</button>
   </div>
 </header>
 
 <section class="hero">
   <div class="tag-pill" id="hero-tag"></div>
   <h1>Padhai Ab Hogi <span>Next Level</span>!</h1>
-  <p>Class 8th, 9th & 10th (MP Board / CBSE) — Sign up now to watch a Free Demo Class & download Handwritten Notes.</p>
+  <p>Class 8th, 9th & 10th (MP Board / CBSE) — Sign up or Login now to access your Free Demo Class & Handwritten Notes.</p>
   <div class="hero-btns">
-    <button class="btn-gold" onclick="openAuthModal()">▶️ Watch Free Demo Class</button>
-    <a href="#batches" class="btn-glass">📚 Explore Batches</a>
+    <button class="btn-gold" onclick="openAuthModal()">Sign Up / Login</button>
+    <a href="#batches" class="btn-glass">Explore Batches</a>
   </div>
 </section>
 
@@ -120,7 +118,7 @@ const SITE_CONFIG = {
           <li>✅ Weekly Live Quiz & Doubt Class</li>
         </ul>
         <div class="card-actions">
-          <button class="btn btn-indigo" onclick="openNotes('Class 8th')">📄 Notes</button>
+          <button class="btn btn-indigo" onclick="requireLoginForNotes('Class 8th')">📄 Notes</button>
           <button class="btn btn-outline" onclick="openAuthModal()">▶️ Free Demo</button>
         </div>
       </div>
@@ -139,7 +137,7 @@ const SITE_CONFIG = {
           <li>✅ Regular Chapter Tests & Rank Analysis</li>
         </ul>
         <div class="card-actions">
-          <button class="btn btn-indigo" onclick="openNotes('Class 9th')">📄 Notes</button>
+          <button class="btn btn-indigo" onclick="requireLoginForNotes('Class 9th')">📄 Notes</button>
           <button class="btn btn-outline" onclick="openAuthModal()">▶️ Free Demo</button>
         </div>
       </div>
@@ -158,7 +156,7 @@ const SITE_CONFIG = {
           <li>✅ Mega Live Quiz & Personal Mentorship</li>
         </ul>
         <div class="card-actions">
-          <button class="btn btn-indigo" onclick="openNotes('Class 10th')">📄 Notes</button>
+          <button class="btn btn-indigo" onclick="requireLoginForNotes('Class 10th')">📄 Notes</button>
           <button class="btn btn-outline" onclick="openAuthModal()">▶️ Free Demo</button>
         </div>
       </div>
@@ -166,13 +164,14 @@ const SITE_CONFIG = {
   </div>
 </div>
 
-<!-- 1. SIGN UP / LOGIN MODAL (वेबसाइट के अंदर ही रजिस्ट्रेशन) -->
+<!-- 1. SIGN UP / LOGIN MODAL -->
 <div class="modal" id="authModal">
   <div class="modal-box">
-    <h3 style="text-align:center; color:#0f172a; margin-bottom:12px;">🎓 Student Portal — Free Demo</h3>
+    <h3 style="text-align:center; color:#0f172a; margin-bottom:4px;">🎓 Sign Up / Login</h3>
+    <p style="text-align:center; font-size:13px; color:#64748b; margin-bottom:14px;">Please Sign Up or Login first to watch Free Demo</p>
     <div class="tabs">
-      <button class="tab-btn active" id="tab-signup" onclick="switchTab('signup')">New Registration (Sign Up)</button>
-      <button class="tab-btn" id="tab-login" onclick="switchTab('login')">Already Registered (Login)</button>
+      <button class="tab-btn active" id="tab-signup" onclick="switchTab('signup')">Sign Up</button>
+      <button class="tab-btn" id="tab-login" onclick="switchTab('login')">Login</button>
     </div>
 
     <!-- Sign Up Form -->
@@ -190,7 +189,7 @@ const SITE_CONFIG = {
       </select>
       <label>Create Password:</label>
       <input type="password" id="reg-pass" placeholder="Create a password" required>
-      <button type="submit" class="btn btn-indigo" style="width:100%; font-size:16px;">Register & Watch Free Demo ▶️</button>
+      <button type="submit" class="btn btn-indigo" style="width:100%; font-size:16px;">Sign Up & Watch Free Demo ▶️</button>
     </form>
 
     <!-- Login Form -->
@@ -199,18 +198,18 @@ const SITE_CONFIG = {
       <input type="tel" id="log-phone" placeholder="Enter your mobile number" required>
       <label>Password:</label>
       <input type="password" id="log-pass" placeholder="Enter your password" required>
-      <button type="submit" class="btn btn-indigo" style="width:100%; font-size:16px;">Login & Watch Demo ▶️</button>
+      <button type="submit" class="btn btn-indigo" style="width:100%; font-size:16px;">Login & Watch Free Demo ▶️</button>
     </form>
 
     <button class="btn btn-outline" style="width:100%; margin-top:10px;" onclick="closeModals()">Close</button>
   </div>
 </div>
 
-<!-- 2. FREE DEMO VIDEO MODAL (लॉगिन के बाद खुलने वाला वीडियो) -->
+<!-- 2. FREE DEMO VIDEO MODAL -->
 <div class="modal" id="demoVideoModal">
   <div class="modal-box" style="max-width:650px;">
     <h3 style="color:#059669;">🎉 Welcome, <span id="welcome-student"></span>!</h3>
-    <p style="font-size:14px; color:#475569; margin-top:4px;">Your Free Demo Class (<b id="welcome-class"></b>) is unlocked below:</p>
+    <p style="font-size:14px; color:#475569; margin-top:4px;">Your Free Demo Video (<b id="welcome-class"></b>) is unlocked below:</p>
     
     <div class="video-wrap">
       <iframe id="demo-iframe" src="" allowfullscreen></iframe>
@@ -218,7 +217,6 @@ const SITE_CONFIG = {
 
     <div style="background:#f8fafc; padding:12px; border-radius:8px; border:1px solid #e2e8f0; font-size:13px; margin-bottom:12px;">
       <b>📌 Want full batch access & all chapter notes?</b><br>
-      Click below to confirm your seat in offline/online batch:
       <a id="enroll-wa-link" href="#" target="_blank" style="display:inline-block; margin-top:8px; background:#22c55e; color:white; padding:6px 14px; border-radius:6px; text-decoration:none; font-weight:bold;">💬 Contact Coaching on WhatsApp</a>
     </div>
 
@@ -231,12 +229,12 @@ const SITE_CONFIG = {
   <div class="modal-box">
     <h3 id="modalTitle" style="color:#0f172a; margin-bottom:14px;">Class Notes</h3>
     <div class="note-row">
-      <span>📘 Chapter 1: Handwritten Notes (Free Sample)</span>
+      <span>📘 Chapter 1: Handwritten Notes (Free Demo)</span>
       <a href="https://google.com" target="_blank" class="badge-free">👁️ View PDF</a>
     </div>
     <div class="note-row">
       <span>🔒 Chapter 2: Complete Notes + Imp Qs</span>
-      <button onclick="closeModals(); openAuthModal();" class="badge-lock">🔒 Login to Unlock</button>
+      <button onclick="alert('This chapter is only for enrolled batch students.')" class="badge-lock">🔒 Locked</button>
     </div>
     <br>
     <button class="btn btn-outline" style="width:100%;" onclick="closeModals()">Close</button>
@@ -245,26 +243,24 @@ const SITE_CONFIG = {
 
 <footer>
   <strong id="footer-name"></strong><br>
-  Class 8th, 9th & 10th Coaching | Free Demo Classes Available<br><br>
+  Class 8th, 9th & 10th Coaching | Smart Learning Portal<br><br>
   © 2026 All Rights Reserved
 </footer>
 
 <script>
-// सेटिंग्स लागू करना
 document.getElementById('name-1').innerText = SITE_CONFIG.coachingNameFirst;
 document.getElementById('name-2').innerText = SITE_CONFIG.coachingNameSecond;
 document.getElementById('site-logo').src = SITE_CONFIG.logoUrl;
 document.getElementById('hero-tag').innerText = "📍 " + SITE_CONFIG.cityTagline;
 document.getElementById('footer-name').innerText = SITE_CONFIG.coachingNameFirst + " " + SITE_CONFIG.coachingNameSecond;
-document.getElementById('enroll-wa-link').href = "https://wa.me" + SITE_CONFIG.whatsappNumber + "?text=Hello%20Sir,%20I%20watched%20the%20Free%20Demo%20and%20want%20to%20join%20the%20batch.";
+document.getElementById('enroll-wa-link').href = "https://wa.me" + SITE_CONFIG.whatsappNumber + "?text=Hello%20Sir,%20I%20watched%20the%20Free%20Demo%20and%20want%20to%20join.";
 
-// चेक करें कि क्या छात्र पहले से लॉगिन है
 function checkUserSession() {
   const user = JSON.parse(localStorage.getItem('coaching_user'));
   if (user) {
     document.getElementById('nav-area').innerHTML = `
       <span class="user-pill">👤 ${user.name} (${user.sClass})</span>
-      <button class="demo-btn" onclick="openDemoVideo()">▶️ Watch Demo</button>
+      <button class="auth-btn" onclick="openDemoVideo()">▶️ Free Demo</button>
       <button onclick="logoutUser()" style="background:none; border:none; color:#f87171; cursor:pointer; font-size:12px; font-weight:bold;">Logout</button>
     `;
   }
@@ -274,9 +270,19 @@ checkUserSession();
 function openAuthModal() {
   const user = JSON.parse(localStorage.getItem('coaching_user'));
   if (user) {
-    openDemoVideo(); // अगर पहले से लॉगिन है तो सीधे वीडियो चलाएं
+    openDemoVideo();
   } else {
     document.getElementById('authModal').style.display = 'flex';
+  }
+}
+
+function requireLoginForNotes(cls) {
+  const user = JSON.parse(localStorage.getItem('coaching_user'));
+  if (!user) {
+    document.getElementById('authModal').style.display = 'flex';
+  } else {
+    document.getElementById('modalTitle').innerText = cls + " — Study Material";
+    document.getElementById('notesModal').style.display = 'flex';
   }
 }
 
@@ -331,16 +337,11 @@ function logoutUser() {
   location.reload();
 }
 
-function openNotes(cls) {
-  document.getElementById('modalTitle').innerText = cls + " — Study Material";
-  document.getElementById('notesModal').style.display = 'flex';
-}
-
 function closeModals() {
   document.getElementById('authModal').style.display = 'none';
   document.getElementById('demoVideoModal').style.display = 'none';
   document.getElementById('notesModal').style.display = 'none';
-  document.getElementById('demo-iframe').src = ""; // वीडियो बंद करें
+  document.getElementById('demo-iframe').src = "";
 }
 </script>
 </body>
