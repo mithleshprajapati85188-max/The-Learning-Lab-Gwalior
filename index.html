@@ -3,43 +3,41 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Learning Lab Gwalior | Class 8th to 12th Coaching</title>
-<meta name="description" content="The Learning Lab Gwalior - Smart Coaching for Class 8th, 9th, 10th & 11th. Live Classes, Handwritten Notes & Weekly Tests.">
+<title>Coaching Portal | Free Demo & Courses</title>
 <style>
   @import url('https://googleapis.com');
   * { box-sizing: border-box; font-family: 'Poppins', sans-serif; margin: 0; padding: 0; }
   body { background: #f4f6fb; color: #1e293b; }
 
   /* Top Navbar */
-  header { background: #0f172a; color: white; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
-  .logo { font-size: 21px; font-weight: 800; display: flex; align-items: center; gap: 8px; }
-  .logo span { color: #facc15; }
-  .wa-btn { background: #22c55e; color: white; padding: 8px 16px; border-radius: 50px; text-decoration: none; font-weight: 600; font-size: 14px; transition: 0.2s; }
-  .wa-btn:hover { background: #16a34a; }
+  header { background: #0f172a; color: white; padding: 12px 22px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+  .brand { display: flex; align-items: center; gap: 10px; }
+  .brand img { height: 40px; width: 40px; border-radius: 8px; object-fit: cover; background: #fff; }
+  .logo-text { font-size: 20px; font-weight: 800; color: white; }
+  .logo-text span { color: #facc15; }
+  .nav-btns { display: flex; gap: 10px; align-items: center; }
+  .demo-btn { background: #facc15; color: #0f172a; padding: 8px 16px; border-radius: 50px; border: none; font-weight: 700; font-size: 14px; cursor: pointer; }
+  .user-pill { background: #1e293b; color: #38bdf8; padding: 6px 14px; border-radius: 50px; font-size: 13px; font-weight: 600; border: 1px solid #38bdf8; }
 
-  /* PW Style Hero Banner */
-  .hero { background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #312e81 100%); color: white; text-align: center; padding: 55px 20px; position: relative; overflow: hidden; }
+  /* Hero Banner */
+  .hero { background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #312e81 100%); color: white; text-align: center; padding: 55px 20px; }
   .tag-pill { background: rgba(250, 204, 21, 0.15); color: #facc15; border: 1px solid #facc15; padding: 5px 14px; border-radius: 50px; font-size: 13px; font-weight: 600; display: inline-block; margin-bottom: 14px; }
   .hero h1 { font-size: 32px; font-weight: 800; line-height: 1.3; margin-bottom: 12px; }
   .hero h1 span { color: #facc15; }
   .hero p { font-size: 16px; color: #cbd5e1; max-width: 600px; margin: 0 auto 24px; }
   .hero-btns { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
-  .btn-gold { background: #facc15; color: #0f172a; padding: 12px 26px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 15px; }
+  .btn-gold { background: #facc15; color: #0f172a; padding: 12px 26px; border-radius: 8px; border: none; font-weight: 700; font-size: 15px; cursor: pointer; text-decoration: none; }
   .btn-glass { background: rgba(255,255,255,0.1); color: white; border: 1px solid rgba(255,255,255,0.3); padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 15px; }
 
-  /* Main Container */
+  /* Container & Cards */
   .container { max-width: 1080px; margin: 35px auto; padding: 0 18px; }
-  .sec-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
-  .sec-head h2 { font-size: 24px; font-weight: 700; color: #0f172a; border-left: 5px solid #4f46e5; padding-left: 12px; }
-
-  /* Batch Cards Grid */
+  .sec-head h2 { font-size: 24px; font-weight: 700; color: #0f172a; border-left: 5px solid #4f46e5; padding-left: 12px; margin-bottom: 20px; }
   .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; margin-bottom: 45px; }
-  .card { background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.06); border: 1px solid #e2e8f0; transition: transform 0.2s; }
-  .card:hover { transform: translateY(-5px); }
-  .card-banner { background: linear-gradient(135deg, #4f46e5, #7c3aed); color: white; padding: 18px 20px; position: relative; }
+  .card { background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.06); border: 1px solid #e2e8f0; }
+  .card-banner { background: linear-gradient(135deg, #4f46e5, #7c3aed); color: white; padding: 18px 20px; }
   .card-banner.green { background: linear-gradient(135deg, #059669, #10b981); }
   .card-banner.amber { background: linear-gradient(135deg, #d97706, #f59e0b); }
-  .batch-tag { background: rgba(0,0,0,0.25); padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 700; letter-spacing: 0.5px; }
+  .batch-tag { background: rgba(0,0,0,0.25); padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 700; }
   .card-banner h3 { font-size: 21px; margin-top: 8px; font-weight: 700; }
   .card-body { padding: 20px; }
   .features { list-style: none; margin-bottom: 18px; font-size: 14px; color: #475569; }
@@ -49,32 +47,57 @@
   .btn-indigo { background: #4f46e5; color: white; }
   .btn-outline { background: #f8fafc; color: #0f172a; border: 1.5px solid #cbd5e1; }
 
-  /* Modal for Notes & Lectures */
-  .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.75); z-index: 999; justify-content: center; align-items: center; padding: 15px; }
-  .modal-box { background: white; max-width: 520px; width: 100%; padding: 24px; border-radius: 16px; box-shadow: 0 20px 40px rgba(0,0,0,0.25); }
+  /* Modals (Sign Up / Login & Demo Video) */
+  .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.8); z-index: 999; justify-content: center; align-items: center; padding: 15px; overflow-y: auto; }
+  .modal-box { background: white; max-width: 520px; width: 100%; padding: 24px; border-radius: 16px; box-shadow: 0 20px 40px rgba(0,0,0,0.3); position: relative; }
+  .tabs { display: flex; gap: 10px; margin-bottom: 18px; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; }
+  .tab-btn { flex: 1; padding: 8px; border: none; background: #f1f5f9; border-radius: 6px; font-weight: 700; cursor: pointer; }
+  .tab-btn.active { background: #4f46e5; color: white; }
+  input, select { width: 100%; padding: 11px; margin: 6px 0 14px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 14px; }
+  .video-wrap { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; margin: 12px 0; background: #000; }
+  .video-wrap iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
   .note-row { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid #f1f5f9; font-size: 14px; }
   .badge-free { background: #dcfce7; color: #166534; padding: 5px 12px; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 12px; }
   .badge-lock { background: #fee2e2; color: #991b1b; padding: 5px 12px; border-radius: 6px; font-weight: 700; border: none; cursor: pointer; font-size: 12px; }
 
-  /* Footer */
   footer { background: #0f172a; color: #94a3b8; text-align: center; padding: 28px 15px; font-size: 14px; margin-top: 50px; }
   footer strong { color: white; }
 </style>
 </head>
 <body>
 
+<script>
+// ================= यहाँ अपनी कोचिंग की सेटिंग्स बदलें =================
+const SITE_CONFIG = {
+  coachingNameFirst: "The Learning",   // नाम का पहला हिस्सा
+  coachingNameSecond: "Lab",           // नाम का पीला हिस्सा
+  cityTagline: "GWALIOR'S SMART COACHING PORTAL",
+  // नीचे अपने लोगो की इमेज लिंक पेस्ट करें (ImgBB से बनाकर):
+  logoUrl: "https://flaticon.com",
+  // नीचे अपने YouTube डेमो वीडियो का Embed लिंक डालें (watch?v= की जगह embed/ लिखें):
+  demoVideoEmbedUrl: "https://youtube.com",
+  whatsappNumber: "919999999999"       // सिर्फ़ Batch Enroll के लिए
+};
+// =====================================================================
+</script>
+
 <header>
-  <div class="logo">🎓 The Learning <span>Lab</span></div>
-  <a href="https://wa.me" target="_blank" class="wa-btn">💬 Join Demo</a>
+  <div class="brand">
+    <img id="site-logo" src="" alt="Logo">
+    <div class="logo-text"><span id="name-1" style="color:white;"></span> <span id="name-2"></span></div>
+  </div>
+  <div class="nav-btns" id="nav-area">
+    <button class="demo-btn" onclick="openAuthModal()">🎓 Join Free Demo</button>
+  </div>
 </header>
 
 <section class="hero">
-  <div class="tag-pill">📍 GWALIOR'S SMART COACHING PORTAL</div>
+  <div class="tag-pill" id="hero-tag"></div>
   <h1>Padhai Ab Hogi <span>Next Level</span>!</h1>
-  <p>Class 8th, 9th & 10th (MP Board / CBSE) — Handwritten Notes, Video Lectures & Weekly Live Mega Quiz.</p>
+  <p>Class 8th, 9th & 10th (MP Board / CBSE) — Sign up now to watch a Free Demo Class & download Handwritten Notes.</p>
   <div class="hero-btns">
-    <a href="#batches" class="btn-gold">🚀 Explore Batches</a>
-    <a href="https://wa.me" target="_blank" class="btn-glass">📞 Book Free Demo</a>
+    <button class="btn-gold" onclick="openAuthModal()">▶️ Watch Free Demo Class</button>
+    <a href="#batches" class="btn-glass">📚 Explore Batches</a>
   </div>
 </section>
 
@@ -94,11 +117,11 @@
         <ul class="features">
           <li>✅ Maths, Science, SST, English & Hindi</li>
           <li>✅ Chapter-wise Handwritten PDF Notes</li>
-          <li>✅ Weekly Sunday Live Quiz & Doubt Class</li>
+          <li>✅ Weekly Live Quiz & Doubt Class</li>
         </ul>
         <div class="card-actions">
-          <button class="btn btn-indigo" onclick="openContent('Class 8th')">📄 Notes & Videos</button>
-          <a href="https://wa.me" target="_blank" class="btn btn-outline">Enroll</a>
+          <button class="btn btn-indigo" onclick="openNotes('Class 8th')">📄 Notes</button>
+          <button class="btn btn-outline" onclick="openAuthModal()">▶️ Free Demo</button>
         </div>
       </div>
     </div>
@@ -116,8 +139,8 @@
           <li>✅ Regular Chapter Tests & Rank Analysis</li>
         </ul>
         <div class="card-actions">
-          <button class="btn btn-indigo" onclick="openContent('Class 9th')">📄 Notes & Videos</button>
-          <a href="https://wa.me" target="_blank" class="btn btn-outline">Enroll</a>
+          <button class="btn btn-indigo" onclick="openNotes('Class 9th')">📄 Notes</button>
+          <button class="btn btn-outline" onclick="openAuthModal()">▶️ Free Demo</button>
         </div>
       </div>
     </div>
@@ -135,45 +158,189 @@
           <li>✅ Mega Live Quiz & Personal Mentorship</li>
         </ul>
         <div class="card-actions">
-          <button class="btn btn-indigo" onclick="openContent('Class 10th')">📄 Notes & Videos</button>
-          <a href="https://wa.me" target="_blank" class="btn btn-outline">Enroll</a>
+          <button class="btn btn-indigo" onclick="openNotes('Class 10th')">📄 Notes</button>
+          <button class="btn btn-outline" onclick="openAuthModal()">▶️ Free Demo</button>
         </div>
       </div>
     </div>
   </div>
 </div>
 
-<!-- Notes & Lectures Modal -->
-<div class="modal" id="contentModal">
+<!-- 1. SIGN UP / LOGIN MODAL (वेबसाइट के अंदर ही रजिस्ट्रेशन) -->
+<div class="modal" id="authModal">
   <div class="modal-box">
-    <h3 id="modalTitle" style="color:#0f172a; margin-bottom:14px;">Class Content</h3>
-    <div class="note-row">
-      <span>📘 Chapter 1: Handwritten Notes (PDF)</span>
-      <a href="https://google.com" target="_blank" class="badge-free">👁️ View Free</a>
+    <h3 style="text-align:center; color:#0f172a; margin-bottom:12px;">🎓 Student Portal — Free Demo</h3>
+    <div class="tabs">
+      <button class="tab-btn active" id="tab-signup" onclick="switchTab('signup')">New Registration (Sign Up)</button>
+      <button class="tab-btn" id="tab-login" onclick="switchTab('login')">Already Registered (Login)</button>
     </div>
+
+    <!-- Sign Up Form -->
+    <form id="signup-form" onsubmit="handleSignup(event)">
+      <label>Full Name:</label>
+      <input type="text" id="reg-name" placeholder="Enter your full name" required>
+      <label>Mobile Number:</label>
+      <input type="tel" id="reg-phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" required>
+      <label>Select Class:</label>
+      <select id="reg-class">
+        <option value="Class 8th">Class 8th</option>
+        <option value="Class 9th">Class 9th</option>
+        <option value="Class 10th">Class 10th</option>
+        <option value="Class 11th">Class 11th</option>
+      </select>
+      <label>Create Password:</label>
+      <input type="password" id="reg-pass" placeholder="Create a password" required>
+      <button type="submit" class="btn btn-indigo" style="width:100%; font-size:16px;">Register & Watch Free Demo ▶️</button>
+    </form>
+
+    <!-- Login Form -->
+    <form id="login-form" style="display:none;" onsubmit="handleLogin(event)">
+      <label>Registered Mobile Number:</label>
+      <input type="tel" id="log-phone" placeholder="Enter your mobile number" required>
+      <label>Password:</label>
+      <input type="password" id="log-pass" placeholder="Enter your password" required>
+      <button type="submit" class="btn btn-indigo" style="width:100%; font-size:16px;">Login & Watch Demo ▶️</button>
+    </form>
+
+    <button class="btn btn-outline" style="width:100%; margin-top:10px;" onclick="closeModals()">Close</button>
+  </div>
+</div>
+
+<!-- 2. FREE DEMO VIDEO MODAL (लॉगिन के बाद खुलने वाला वीडियो) -->
+<div class="modal" id="demoVideoModal">
+  <div class="modal-box" style="max-width:650px;">
+    <h3 style="color:#059669;">🎉 Welcome, <span id="welcome-student"></span>!</h3>
+    <p style="font-size:14px; color:#475569; margin-top:4px;">Your Free Demo Class (<b id="welcome-class"></b>) is unlocked below:</p>
+    
+    <div class="video-wrap">
+      <iframe id="demo-iframe" src="" allowfullscreen></iframe>
+    </div>
+
+    <div style="background:#f8fafc; padding:12px; border-radius:8px; border:1px solid #e2e8f0; font-size:13px; margin-bottom:12px;">
+      <b>📌 Want full batch access & all chapter notes?</b><br>
+      Click below to confirm your seat in offline/online batch:
+      <a id="enroll-wa-link" href="#" target="_blank" style="display:inline-block; margin-top:8px; background:#22c55e; color:white; padding:6px 14px; border-radius:6px; text-decoration:none; font-weight:bold;">💬 Contact Coaching on WhatsApp</a>
+    </div>
+
+    <button class="btn btn-outline" style="width:100%;" onclick="closeModals()">Close Video</button>
+  </div>
+</div>
+
+<!-- 3. NOTES MODAL -->
+<div class="modal" id="notesModal">
+  <div class="modal-box">
+    <h3 id="modalTitle" style="color:#0f172a; margin-bottom:14px;">Class Notes</h3>
     <div class="note-row">
-      <span>🎥 Lecture 1: Full Concept Video</span>
-      <a href="https://youtube.com" target="_blank" class="badge-free">▶️ Watch Free</a>
+      <span>📘 Chapter 1: Handwritten Notes (Free Sample)</span>
+      <a href="https://google.com" target="_blank" class="badge-free">👁️ View PDF</a>
     </div>
     <div class="note-row">
       <span>🔒 Chapter 2: Complete Notes + Imp Qs</span>
-      <button onclick="alert('Ye batch students ke liye locked hai! Unlock karne ke liye WhatsApp par message karein.')" class="badge-lock">🔒 Locked</button>
+      <button onclick="closeModals(); openAuthModal();" class="badge-lock">🔒 Login to Unlock</button>
     </div>
     <br>
-    <button class="btn btn-outline" style="width:100%;" onclick="document.getElementById('contentModal').style.display='none'">Close</button>
+    <button class="btn btn-outline" style="width:100%;" onclick="closeModals()">Close</button>
   </div>
 </div>
 
 <footer>
-  <strong>The Learning Lab — Gwalior</strong><br>
+  <strong id="footer-name"></strong><br>
   Class 8th, 9th & 10th Coaching | Free Demo Classes Available<br><br>
   © 2026 All Rights Reserved
 </footer>
 
 <script>
-function openContent(cls) {
+// सेटिंग्स लागू करना
+document.getElementById('name-1').innerText = SITE_CONFIG.coachingNameFirst;
+document.getElementById('name-2').innerText = SITE_CONFIG.coachingNameSecond;
+document.getElementById('site-logo').src = SITE_CONFIG.logoUrl;
+document.getElementById('hero-tag').innerText = "📍 " + SITE_CONFIG.cityTagline;
+document.getElementById('footer-name').innerText = SITE_CONFIG.coachingNameFirst + " " + SITE_CONFIG.coachingNameSecond;
+document.getElementById('enroll-wa-link').href = "https://wa.me" + SITE_CONFIG.whatsappNumber + "?text=Hello%20Sir,%20I%20watched%20the%20Free%20Demo%20and%20want%20to%20join%20the%20batch.";
+
+// चेक करें कि क्या छात्र पहले से लॉगिन है
+function checkUserSession() {
+  const user = JSON.parse(localStorage.getItem('coaching_user'));
+  if (user) {
+    document.getElementById('nav-area').innerHTML = `
+      <span class="user-pill">👤 ${user.name} (${user.sClass})</span>
+      <button class="demo-btn" onclick="openDemoVideo()">▶️ Watch Demo</button>
+      <button onclick="logoutUser()" style="background:none; border:none; color:#f87171; cursor:pointer; font-size:12px; font-weight:bold;">Logout</button>
+    `;
+  }
+}
+checkUserSession();
+
+function openAuthModal() {
+  const user = JSON.parse(localStorage.getItem('coaching_user'));
+  if (user) {
+    openDemoVideo(); // अगर पहले से लॉगिन है तो सीधे वीडियो चलाएं
+  } else {
+    document.getElementById('authModal').style.display = 'flex';
+  }
+}
+
+function switchTab(tab) {
+  document.getElementById('signup-form').style.display = (tab === 'signup') ? 'block' : 'none';
+  document.getElementById('login-form').style.display = (tab === 'login') ? 'block' : 'none';
+  document.getElementById('tab-signup').classList.toggle('active', tab === 'signup');
+  document.getElementById('tab-login').classList.toggle('active', tab === 'login');
+}
+
+function handleSignup(e) {
+  e.preventDefault();
+  const user = {
+    name: document.getElementById('reg-name').value.trim(),
+    phone: document.getElementById('reg-phone').value.trim(),
+    sClass: document.getElementById('reg-class').value,
+    pass: document.getElementById('reg-pass').value
+  };
+  localStorage.setItem('coaching_user', JSON.stringify(user));
+  localStorage.setItem('user_' + user.phone, JSON.stringify(user));
+  closeModals();
+  checkUserSession();
+  openDemoVideo();
+}
+
+function handleLogin(e) {
+  e.preventDefault();
+  const phone = document.getElementById('log-phone').value.trim();
+  const pass = document.getElementById('log-pass').value;
+  const saved = JSON.parse(localStorage.getItem('user_' + phone));
+  if (saved && saved.pass === pass) {
+    localStorage.setItem('coaching_user', JSON.stringify(saved));
+    closeModals();
+    checkUserSession();
+    openDemoVideo();
+  } else {
+    alert("❌ Invalid Mobile Number or Password! Please Sign Up first.");
+  }
+}
+
+function openDemoVideo() {
+  const user = JSON.parse(localStorage.getItem('coaching_user'));
+  if (!user) { openAuthModal(); return; }
+  document.getElementById('welcome-student').innerText = user.name;
+  document.getElementById('welcome-class').innerText = user.sClass;
+  document.getElementById('demo-iframe').src = SITE_CONFIG.demoVideoEmbedUrl;
+  document.getElementById('demoVideoModal').style.display = 'flex';
+}
+
+function logoutUser() {
+  localStorage.removeItem('coaching_user');
+  location.reload();
+}
+
+function openNotes(cls) {
   document.getElementById('modalTitle').innerText = cls + " — Study Material";
-  document.getElementById('contentModal').style.display = 'flex';
+  document.getElementById('notesModal').style.display = 'flex';
+}
+
+function closeModals() {
+  document.getElementById('authModal').style.display = 'none';
+  document.getElementById('demoVideoModal').style.display = 'none';
+  document.getElementById('notesModal').style.display = 'none';
+  document.getElementById('demo-iframe').src = ""; // वीडियो बंद करें
 }
 </script>
 </body>
