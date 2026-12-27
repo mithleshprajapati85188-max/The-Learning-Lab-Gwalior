@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Learning Lab Gwalior | Class 8th to 12th Coaching</title>
+<meta name="description" content="The Learning Lab Gwalior - Smart Coaching for Class 8th, 9th, 10th & 11th. Live Classes, Handwritten Notes & Weekly Tests.">
+<style>
+  @import url('https://googleapis.com');
+  * { box-sizing: border-box; font-family: 'Poppins', sans-serif; margin: 0; padding: 0; }
+  body { background: #f4f6fb; color: #1e293b; }
+
+  /* Top Navbar */
+  header { background: #0f172a; color: white; padding: 14px 24px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+  .logo { font-size: 21px; font-weight: 800; display: flex; align-items: center; gap: 8px; }
+  .logo span { color: #facc15; }
+  .wa-btn { background: #22c55e; color: white; padding: 8px 16px; border-radius: 50px; text-decoration: none; font-weight: 600; font-size: 14px; transition: 0.2s; }
+  .wa-btn:hover { background: #16a34a; }
+
+  /* PW Style Hero Banner */
+  .hero { background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #312e81 100%); color: white; text-align: center; padding: 55px 20px; position: relative; overflow: hidden; }
+  .tag-pill { background: rgba(250, 204, 21, 0.15); color: #facc15; border: 1px solid #facc15; padding: 5px 14px; border-radius: 50px; font-size: 13px; font-weight: 600; display: inline-block; margin-bottom: 14px; }
+  .hero h1 { font-size: 32px; font-weight: 800; line-height: 1.3; margin-bottom: 12px; }
+  .hero h1 span { color: #facc15; }
+  .hero p { font-size: 16px; color: #cbd5e1; max-width: 600px; margin: 0 auto 24px; }
+  .hero-btns { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+  .btn-gold { background: #facc15; color: #0f172a; padding: 12px 26px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 15px; }
+  .btn-glass { background: rgba(255,255,255,0.1); color: white; border: 1px solid rgba(255,255,255,0.3); padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 15px; }
+
+  /* Main Container */
+  .container { max-width: 1080px; margin: 35px auto; padding: 0 18px; }
+  .sec-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+  .sec-head h2 { font-size: 24px; font-weight: 700; color: #0f172a; border-left: 5px solid #4f46e5; padding-left: 12px; }
+
+  /* Batch Cards Grid */
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; margin-bottom: 45px; }
+  .card { background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 25px rgba(0,0,0,0.06); border: 1px solid #e2e8f0; transition: transform 0.2s; }
+  .card:hover { transform: translateY(-5px); }
+  .card-banner { background: linear-gradient(135deg, #4f46e5, #7c3aed); color: white; padding: 18px 20px; position: relative; }
+  .card-banner.green { background: linear-gradient(135deg, #059669, #10b981); }
+  .card-banner.amber { background: linear-gradient(135deg, #d97706, #f59e0b); }
+  .batch-tag { background: rgba(0,0,0,0.25); padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 700; letter-spacing: 0.5px; }
+  .card-banner h3 { font-size: 21px; margin-top: 8px; font-weight: 700; }
+  .card-body { padding: 20px; }
+  .features { list-style: none; margin-bottom: 18px; font-size: 14px; color: #475569; }
+  .features li { margin-bottom: 8px; }
+  .card-actions { display: flex; gap: 10px; }
+  .btn { flex: 1; text-align: center; padding: 11px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; cursor: pointer; border: none; }
+  .btn-indigo { background: #4f46e5; color: white; }
+  .btn-outline { background: #f8fafc; color: #0f172a; border: 1.5px solid #cbd5e1; }
+
+  /* Modal for Notes & Lectures */
+  .modal { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(15, 23, 42, 0.75); z-index: 999; justify-content: center; align-items: center; padding: 15px; }
+  .modal-box { background: white; max-width: 520px; width: 100%; padding: 24px; border-radius: 16px; box-shadow: 0 20px 40px rgba(0,0,0,0.25); }
+  .note-row { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid #f1f5f9; font-size: 14px; }
+  .badge-free { background: #dcfce7; color: #166534; padding: 5px 12px; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 12px; }
+  .badge-lock { background: #fee2e2; color: #991b1b; padding: 5px 12px; border-radius: 6px; font-weight: 700; border: none; cursor: pointer; font-size: 12px; }
+
+  /* Footer */
+  footer { background: #0f172a; color: #94a3b8; text-align: center; padding: 28px 15px; font-size: 14px; margin-top: 50px; }
+  footer strong { color: white; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🎓 The Learning <span>Lab</span></div>
+  <a href="https://wa.me" target="_blank" class="wa-btn">💬 Join Demo</a>
+</header>
+
+<section class="hero">
+  <div class="tag-pill">📍 GWALIOR'S SMART COACHING PORTAL</div>
+  <h1>Padhai Ab Hogi <span>Next Level</span>!</h1>
+  <p>Class 8th, 9th & 10th (MP Board / CBSE) — Handwritten Notes, Video Lectures & Weekly Live Mega Quiz.</p>
+  <div class="hero-btns">
+    <a href="#batches" class="btn-gold">🚀 Explore Batches</a>
+    <a href="https://wa.me" target="_blank" class="btn-glass">📞 Book Free Demo</a>
+  </div>
+</section>
+
+<div class="container" id="batches">
+  <div class="sec-head">
+    <h2>🔥 Popular Batches (2026–27)</h2>
+  </div>
+
+  <div class="grid">
+    <!-- Class 8th -->
+    <div class="card">
+      <div class="card-banner green">
+        <span class="batch-tag">FOUNDATION BATCH</span>
+        <h3>Class 8th All Subjects</h3>
+      </div>
+      <div class="card-body">
+        <ul class="features">
+          <li>✅ Maths, Science, SST, English & Hindi</li>
+          <li>✅ Chapter-wise Handwritten PDF Notes</li>
+          <li>✅ Weekly Sunday Live Quiz & Doubt Class</li>
+        </ul>
+        <div class="card-actions">
+          <button class="btn btn-indigo" onclick="openContent('Class 8th')">📄 Notes & Videos</button>
+          <a href="https://wa.me" target="_blank" class="btn btn-outline">Enroll</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Class 9th -->
+    <div class="card">
+      <div class="card-banner">
+        <span class="batch-tag">TARGET NCERT / MP BOARD</span>
+        <h3>Class 9th Target Batch</h3>
+      </div>
+      <div class="card-body">
+        <ul class="features">
+          <li>✅ Complete NCERT + Exam Oriented Prep</li>
+          <li>✅ Colorful Diagrams & Easy Notes</li>
+          <li>✅ Regular Chapter Tests & Rank Analysis</li>
+        </ul>
+        <div class="card-actions">
+          <button class="btn btn-indigo" onclick="openContent('Class 9th')">📄 Notes & Videos</button>
+          <a href="https://wa.me" target="_blank" class="btn btn-outline">Enroll</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Class 10th -->
+    <div class="card">
+      <div class="card-banner amber">
+        <span class="batch-tag">BOARD BOOSTER 2026</span>
+        <h3>Class 10th Board Special</h3>
+      </div>
+      <div class="card-body">
+        <ul class="features">
+          <li>✅ 100% Board Pattern + PYQ Solutions</li>
+          <li>✅ Premium Handwritten Notes & Formulas</li>
+          <li>✅ Mega Live Quiz & Personal Mentorship</li>
+        </ul>
+        <div class="card-actions">
+          <button class="btn btn-indigo" onclick="openContent('Class 10th')">📄 Notes & Videos</button>
+          <a href="https://wa.me" target="_blank" class="btn btn-outline">Enroll</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Notes & Lectures Modal -->
+<div class="modal" id="contentModal">
+  <div class="modal-box">
+    <h3 id="modalTitle" style="color:#0f172a; margin-bottom:14px;">Class Content</h3>
+    <div class="note-row">
+      <span>📘 Chapter 1: Handwritten Notes (PDF)</span>
+      <a href="https://google.com" target="_blank" class="badge-free">👁️ View Free</a>
+    </div>
+    <div class="note-row">
+      <span>🎥 Lecture 1: Full Concept Video</span>
+      <a href="https://youtube.com" target="_blank" class="badge-free">▶️ Watch Free</a>
+    </div>
+    <div class="note-row">
+      <span>🔒 Chapter 2: Complete Notes + Imp Qs</span>
+      <button onclick="alert('Ye batch students ke liye locked hai! Unlock karne ke liye WhatsApp par message karein.')" class="badge-lock">🔒 Locked</button>
+    </div>
+    <br>
+    <button class="btn btn-outline" style="width:100%;" onclick="document.getElementById('contentModal').style.display='none'">Close</button>
+  </div>
+</div>
+
+<footer>
+  <strong>The Learning Lab — Gwalior</strong><br>
+  Class 8th, 9th & 10th Coaching | Free Demo Classes Available<br><br>
+  © 2026 All Rights Reserved
+</footer>
+
+<script>
+function openContent(cls) {
+  document.getElementById('modalTitle').innerText = cls + " — Study Material";
+  document.getElementById('contentModal').style.display = 'flex';
+}
+</script>
+</body>
+</html>
